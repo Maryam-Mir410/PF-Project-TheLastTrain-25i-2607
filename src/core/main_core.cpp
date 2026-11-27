@@ -41,10 +41,20 @@ int main() {
     std::cout << "===========================================\n";
     std::cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
     std::cout << "===========================================\n";
+    
+    
+        for (int f = NUM_FLOORS - 1; f >= 0; f--) {
+        for (int g = 0; g < ROOMS_PER_FLOOR - 1; g++) std::cout << "[" << horizontalConn[f][g] << "]";
+        std::cout << "  ";
+        for (int r = 0; r < ROOMS_PER_FLOOR; r++) std::cout << entityCounts[f][r] << " ";
+        std::cout << "\n";
+    }
+    std::cout << energy << " " << time << " " << score << "\n";
 
-    runSimulation(playerFloor, playerRoom, energy, time, score,
+     /* runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
                   horizontalConn, roomEntities, entityCounts);
+                  */
 
     return 0;
 }
