@@ -9,6 +9,7 @@ const int TOTAL_ROOMS = 20;
 // --- Resource Pools ---
 const int MAX_ENERGY = 100;
 const int MAX_TIME = 100;
+const int MAX_EMERGENCY_TRIPS = 3;
 const int INITIAL_ENERGY = 100;
 const int INITIAL_TIME = 50;
 const int INITIAL_SCORE = 0;
