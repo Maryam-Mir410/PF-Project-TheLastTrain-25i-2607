@@ -86,24 +86,79 @@ static bool readLine(char buf[MAX_LINE_LEN])
     return true;
 }
 
+static void printBar(int value, int maxValue)
+{
+    int filled = value * 20 / maxValue;
+    std::cout << "[";
+    for (int i = 0; i < 20; i++) std::cout << (i < filled ? '=' : '-');
+    std::cout << "]";
+}
+
+static void printLinkRow(int upper)
+{
+    char row[35];
+    for (int i = 0; i < 34; i++) row[i] = ' ';
+    row[34] = '\0';
+
+    if (upper == 2 || upper == 3 || upper == 5) {
+        row[2] = 'S';
+        row[3] = (upper == 2) ? '1' : (upper == 3) ? '2' : '3';
+    }
+    if (upper == 2) {
+        row[10] = 'L';
+        row[11] = '1';
+        row[18] = 'L';
+        row[19] = '1';
+    }
+    if (upper == 5) {
+        row[26] = 'L';
+        row[27] = '2';
+    }
+    if (upper == 4 || upper == 3) row[26] = ':';
+
+    std::cout << "      " << row << "\n";
+}
+
 static void showScreen(int playerFloor, int playerRoom, int energy, int time, int score,
                        const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
-                       int emergencyTripsLeft)
+                       int emergencyTripsLeft,
+                       const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
+                       const int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR],
+                       const bool objectives[NUM_OBJECTIVES])
 {
-    std::cout << "\n===== THE LAST TRAIN =====\n\n";
-    std::cout << "      R1     R2     R3     R4\n";
+    std::cout << "\n================ THE LAST TRAIN ================\n\n";
+    std::cout << "        R1      R2      R3      R4\n";
     for (int f = NUM_FLOORS; f >= 1; f--) {
-        std::cout << "F" << f << "   ";
+        std::cout << "  F" << f << "  ";
         for (int r = 1; r <= ROOMS_PER_FLOOR; r++) {
-            if (f == playerFloor && r == playerRoom) std::cout << "[ P ]  ";
-            else std::cout << "[   ]  ";
+            char mark = ' ';
+            if (f == playerFloor && r == playerRoom) mark = 'P';
+            else if (entityCounts[f - 1][r - 1] > 0) mark = '*';
+            std::cout << "[ " << mark << " ]";
+            if (r < ROOMS_PER_FLOOR) std::cout << " " << horizontalConn[f - 1][r - 1] << " ";
         }
         std::cout << "\n";
+        if (f > 1) printLinkRow(f);
     }
-    std::cout << "\nLocation: F" << playerFloor << "-R" << playerRoom << "\n";
-    std::cout << "Energy: " << energy << "   Time: " << time << "   Score: " << score << "\n";
-    if (emergencyTripsLeft > 0) std::cout << "Emergency lift trips left: " << emergencyTripsLeft << "\n";
-    std::cout << "Inventory: ";
+
+    std::cout << "\n  P you   * items here   D door   W window   L locked   # wall\n";
+    std::cout << "  S1-S3 stairs   L1 lift 1   L2 lift 2\n\n";
+
+    std::cout << "  Location: F" << playerFloor << "-R" << playerRoom << "\n";
+    std::cout << "  Energy: " << energy << "/" << MAX_ENERGY << " ";
+    printBar(energy, MAX_ENERGY);
+    std::cout << "\n  Time:   " << time << "/" << MAX_TIME << " ";
+    printBar(time, MAX_TIME);
+    std::cout << "\n  Score:  " << score << "\n";
+    if (emergencyTripsLeft > 0) std::cout << "  Emergency lift trips left: " << emergencyTripsLeft << "\n";
+
+    int clues = objectives[OBJ_CLUE_4] + objectives[OBJ_CLUE_2] + objectives[OBJ_CLUE_7];
+    std::cout << "  Goals:  Passenger " << (objectives[OBJ_PASSENGER_RESCUED] ? "[X]" : "[ ]")
+              << "  Cat " << (objectives[OBJ_CAT_SECURED] ? "[X]" : "[ ]")
+              << "  Clues " << clues << "/3"
+              << "  Train Key " << (objectives[OBJ_TRAIN_KEY] ? "[X]" : "[ ]") << "\n";
+
+    std::cout << "  Inventory: ";
     if (inventoryCount == 0) std::cout << "(empty)";
     for (int i = 0; i < inventoryCount; i++) {
         std::cout << "[" << inventory[i] << "] " << inventoryLabel(inventory[i]) << "  ";
@@ -428,7 +483,7 @@ void runSimulation(int& playerFloor, int& playerRoom,
     }
 
     std::cout << "\033[2J\033[H";
-    showScreen(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
+    showScreen(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft, horizontalConn, entityCounts, objectives);
 
     bool running = true;
     while (running) {
@@ -513,7 +568,7 @@ void runSimulation(int& playerFloor, int& playerRoom,
             objectives[OBJ_MISSION_FAILED] = true;
         }
 
-        showScreen(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
+        showScreen(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft, horizontalConn, entityCounts, objectives);
 
         if (checkEndConditions(energy, time, objectives)) {
             if (objectives[OBJ_MISSION_WON]) std::cout << "\n*** MISSION COMPLETE! ***\n";
