@@ -2,689 +2,1119 @@
  THE LAST TRAIN - SIMULATION INITIALIZED   
 ===========================================
 Choose your starting room (floor 1-5, room 1-4), e.g. 1 4, or type load: [2J[H
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [ P ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [ P ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R2
-Energy: 100   Time: 50   Score: 0
-Inventory: (empty)
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R2
+  Energy: 100/100 [====================]
+  Time:   50/100 [==========----------]
+  Score:  0
+  Goals:  Passenger [ ]  Cat [ ]  Clues 0/3  Train Key [ ]
+  Inventory: (empty)
 
 Command (help for list): [2J[HYou collected the Emergency Access Card.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [ P ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [ P ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R2
-Energy: 99   Time: 49   Score: 0
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R2
+  Energy: 99/100 [===================-]
+  Time:   49/100 [=========-----------]
+  Score:  0
+  Emergency lift trips left: 3
+  Goals:  Passenger [ ]  Cat [ ]  Clues 0/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  
 
 Command (help for list): [2J[HYou collected the Medical Kit.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [ P ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [ P ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R2
-Energy: 98   Time: 48   Score: 0
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  [%] Medical Kit  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R2
+  Energy: 98/100 [===================-]
+  Time:   48/100 [=========-----------]
+  Score:  0
+  Emergency lift trips left: 3
+  Goals:  Passenger [ ]  Cat [ ]  Clues 0/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [%] Medical Kit  
 
 Command (help for list): [2J[HYou move to F4-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [ P ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ P ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R1
-Energy: 95   Time: 46   Score: 0
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  [%] Medical Kit  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R1
+  Energy: 95/100 [===================-]
+  Time:   46/100 [=========-----------]
+  Score:  0
+  Emergency lift trips left: 3
+  Goals:  Passenger [ ]  Cat [ ]  Clues 0/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [%] Medical Kit  
 
 Command (help for list): [2J[HYou treated the passenger. Passenger rescued!
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [ P ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ P ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R1
-Energy: 94   Time: 45   Score: 100
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R1
+  Energy: 94/100 [==================--]
+  Time:   45/100 [=========-----------]
+  Score:  100
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 0/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  
 
 Command (help for list): [2J[HYou move to F5-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [ P ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ P ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R1
-Energy: 92   Time: 44   Score: 100
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R1
+  Energy: 92/100 [==================--]
+  Time:   44/100 [========------------]
+  Score:  100
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 0/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  
 
 Command (help for list): [2J[HYou search the room...
   [7] Clue Digit 7
   -> Clue digit found!
   [^] Cabinet
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [ P ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ P ] D [   ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R1
-Energy: 91   Time: 43   Score: 110
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R1
+  Energy: 91/100 [==================--]
+  Time:   43/100 [========------------]
+  Score:  110
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  
 
 Command (help for list): [2J[HYou move to F5-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [ P ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [ P ] D [ * ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R2
-Energy: 89   Time: 42   Score: 110
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R2
+  Energy: 89/100 [=================---]
+  Time:   42/100 [========------------]
+  Score:  110
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  
 
 Command (help for list): [2J[HYou move to F5-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [ P ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ P ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R3
-Energy: 87   Time: 41   Score: 110
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R3
+  Energy: 87/100 [=================---]
+  Time:   41/100 [========------------]
+  Score:  110
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  
 
 Command (help for list): [2J[HYou collected the Cat Carrier.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [ P ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ P ] W [ * ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R3
-Energy: 86   Time: 40   Score: 110
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R3
+  Energy: 86/100 [=================---]
+  Time:   40/100 [========------------]
+  Score:  110
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F5-R4.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [ P ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [ P ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R4
-Energy: 83   Time: 38   Score: 110
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R4
+  Energy: 83/100 [================----]
+  Time:   38/100 [=======-------------]
+  Score:  110
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou used the Observation Token.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [ P ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [ P ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F5-R4
-Energy: 83   Time: 53   Score: 110
-Emergency lift trips left: 3
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R4
+  Energy: 83/100 [================----]
+  Time:   53/100 [==========----------]
+  Score:  110
+  Emergency lift trips left: 3
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F4-R4.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [ P ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [ P ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R4
-Energy: 79   Time: 50   Score: 110
-Emergency lift trips left: 2
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R4
+  Energy: 79/100 [===============-----]
+  Time:   50/100 [==========----------]
+  Score:  110
+  Emergency lift trips left: 2
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F4-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [ P ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ P ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R3
-Energy: 77   Time: 49   Score: 110
-Emergency lift trips left: 2
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R3
+  Energy: 77/100 [===============-----]
+  Time:   49/100 [=========-----------]
+  Score:  110
+  Emergency lift trips left: 2
+  Goals:  Passenger [X]  Cat [ ]  Clues 1/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou search the room...
   [2] Clue Digit 2
   -> Clue digit found!
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [ P ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ P ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R3
-Energy: 76   Time: 48   Score: 120
-Emergency lift trips left: 2
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R3
+  Energy: 76/100 [===============-----]
+  Time:   48/100 [=========-----------]
+  Score:  120
+  Emergency lift trips left: 2
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F4-R4.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [ P ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [ P ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F4-R4
-Energy: 74   Time: 47   Score: 120
-Emergency lift trips left: 2
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F4-R4
+  Energy: 74/100 [==============------]
+  Time:   47/100 [=========-----------]
+  Score:  120
+  Emergency lift trips left: 2
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F2-R4.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [ P ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ * ] D [ P ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F2-R4
-Energy: 70   Time: 44   Score: 120
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R4
+  Energy: 70/100 [==============------]
+  Time:   44/100 [========------------]
+  Score:  120
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F2-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [ P ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ P ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F2-R3
-Energy: 68   Time: 43   Score: 120
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R3
+  Energy: 68/100 [=============-------]
+  Time:   43/100 [========------------]
+  Score:  120
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou used the Emergency Toolkit.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [ P ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ P ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ * ]   [   ] D [ * ]
 
-Location: F2-R3
-Energy: 83   Time: 43   Score: 120
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R3
+  Energy: 83/100 [================----]
+  Time:   43/100 [========------------]
+  Score:  120
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou move to F1-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [ P ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ P ]   [   ] D [ * ]
 
-Location: F1-R2
-Energy: 79   Time: 40   Score: 120
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F1-R2
+  Energy: 79/100 [===============-----]
+  Time:   40/100 [========------------]
+  Score:  120
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  
 
 Command (help for list): [2J[HYou collected the Master Key.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [ P ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [ P ]   [   ] D [ * ]
 
-Location: F1-R2
-Energy: 78   Time: 39   Score: 130
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F1-R2
+  Energy: 78/100 [===============-----]
+  Time:   39/100 [=======-------------]
+  Score:  130
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F1-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [ P ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [ P ] W [   ]   [   ] D [ * ]
 
-Location: F1-R1
-Energy: 75   Time: 37   Score: 130
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F1-R1
+  Energy: 75/100 [===============-----]
+  Time:   37/100 [=======-------------]
+  Score:  130
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F2-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [ P ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [ P ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F2-R1
-Energy: 73   Time: 36   Score: 130
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R1
+  Energy: 73/100 [==============------]
+  Time:   36/100 [=======-------------]
+  Score:  130
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F3-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [ P ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [ P ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R1
-Energy: 71   Time: 35   Score: 130
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R1
+  Energy: 71/100 [==============------]
+  Time:   35/100 [=======-------------]
+  Score:  130
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F3-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [ P ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ P ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R2
-Energy: 69   Time: 34   Score: 130
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R2
+  Energy: 69/100 [=============-------]
+  Time:   34/100 [======--------------]
+  Score:  130
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 2/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou search the room...
   [4] Clue Digit 4
   -> Clue digit found!
   [*] Fuse
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [ P ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ P ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R2
-Energy: 68   Time: 33   Score: 140
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R2
+  Energy: 68/100 [=============-------]
+  Time:   33/100 [======--------------]
+  Score:  140
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F3-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [ P ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ P ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R3
-Energy: 65   Time: 31   Score: 140
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R3
+  Energy: 65/100 [=============-------]
+  Time:   31/100 [======--------------]
+  Score:  140
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [ ]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
 
 Command (help for list): [2J[HYou secured the cat. Cat rescued!
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [ P ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ P ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R3
-Energy: 64   Time: 30   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R3
+  Energy: 64/100 [============--------]
+  Time:   30/100 [======--------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F3-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [ P ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ P ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R2
-Energy: 61   Time: 28   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R2
+  Energy: 61/100 [============--------]
+  Time:   28/100 [=====---------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F3-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [ P ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [ P ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F3-R1
-Energy: 59   Time: 27   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F3-R1
+  Energy: 59/100 [===========---------]
+  Time:   27/100 [=====---------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F2-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [ P ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [ P ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F2-R1
-Energy: 57   Time: 26   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R1
+  Energy: 57/100 [===========---------]
+  Time:   26/100 [=====---------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F2-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [ P ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [ P ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F2-R2
-Energy: 55   Time: 25   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R2
+  Energy: 55/100 [===========---------]
+  Time:   25/100 [=====---------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F1-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [ P ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [ P ] D [ * ]
 
-Location: F1-R3
-Energy: 51   Time: 22   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F1-R3
+  Energy: 51/100 [==========----------]
+  Time:   22/100 [====----------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F2-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [ P ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [ P ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F2-R3
-Energy: 47   Time: 19   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R3
+  Energy: 47/100 [=========-----------]
+  Time:   19/100 [===-----------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F2-R4.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [ P ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [ P ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F2-R4
-Energy: 45   Time: 18   Score: 240
-Emergency lift trips left: 1
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F2-R4
+  Energy: 45/100 [=========-----------]
+  Time:   18/100 [===-----------------]
+  Score:  240
+  Emergency lift trips left: 1
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F5-R4.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [   ]  [ P ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [   ] W [ P ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R4
-Energy: 41   Time: 15   Score: 240
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R4
+  Energy: 41/100 [========------------]
+  Time:   15/100 [===-----------------]
+  Score:  240
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F5-R3.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [   ]  [ P ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [   ] D [ P ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R3
-Energy: 38   Time: 13   Score: 240
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R3
+  Energy: 38/100 [=======-------------]
+  Time:   13/100 [==------------------]
+  Score:  240
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F5-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [ P ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [ P ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R2
-Energy: 36   Time: 12   Score: 240
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R2
+  Energy: 36/100 [=======-------------]
+  Time:   12/100 [==------------------]
+  Score:  240
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou move to F5-R1.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [ P ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ P ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R1
-Energy: 34   Time: 11   Score: 240
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R1
+  Energy: 34/100 [======--------------]
+  Time:   11/100 [==------------------]
+  Score:  240
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HClick! The cabinet opens. Collect the Train Key with: collect ^
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [ P ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ P ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R1
-Energy: 33   Time: 10   Score: 270
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R1
+  Energy: 33/100 [======--------------]
+  Time:   10/100 [==------------------]
+  Score:  270
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [ ]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 Command (help for list): [2J[HYou collected the Train Key.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [ P ]  [   ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ P ] D [   ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R1
-Energy: 32   Time: 9   Score: 280
-Inventory: [$] Emergency Access Card  [<] Master Key  [^] Train Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R1
+  Energy: 32/100 [======--------------]
+  Time:   9/100 [=-------------------]
+  Score:  280
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [X]
+  Inventory: [$] Emergency Access Card  [<] Master Key  [^] Train Key  
 
 Command (help for list): [2J[HYou move to F5-R2.
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [ P ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [ P ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R2
-Energy: 30   Time: 8   Score: 280
-Inventory: [$] Emergency Access Card  [<] Master Key  [^] Train Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R2
+  Energy: 30/100 [======--------------]
+  Time:   8/100 [=-------------------]
+  Score:  280
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [X]
+  Inventory: [$] Emergency Access Card  [<] Master Key  [^] Train Key  
 
 Command (help for list): [2J[HYou started the train and boarded it!
 
-===== THE LAST TRAIN =====
+================ THE LAST TRAIN ================
 
-      R1     R2     R3     R4
-F5   [   ]  [ P ]  [   ]  [   ]  
-F4   [   ]  [   ]  [   ]  [   ]  
-F3   [   ]  [   ]  [   ]  [   ]  
-F2   [   ]  [   ]  [   ]  [   ]  
-F1   [   ]  [   ]  [   ]  [   ]  
+        R1      R2      R3      R4
+  F5  [ * ] D [ P ] D [   ] W [   ]
+        S3                      L2      
+  F4  [ * ] W [   ] # [ * ] D [   ]
+                                :       
+  F3  [   ] L [ * ] W [ * ] D [ * ]
+        S2                      :       
+  F2  [   ] D [   ]   [   ] D [   ]
+        S1      L1      L1              
+  F1  [   ] W [   ]   [   ] D [ * ]
 
-Location: F5-R2
-Energy: 29   Time: 7   Score: 480
-Inventory: [$] Emergency Access Card  [<] Master Key  
+  P you   * items here   D door   W window   L locked   # wall
+  S1-S3 stairs   L1 lift 1   L2 lift 2
+
+  Location: F5-R2
+  Energy: 29/100 [=====---------------]
+  Time:   7/100 [=-------------------]
+  Score:  480
+  Goals:  Passenger [X]  Cat [X]  Clues 3/3  Train Key [X]
+  Inventory: [$] Emergency Access Card  [<] Master Key  
 
 *** MISSION COMPLETE! ***
