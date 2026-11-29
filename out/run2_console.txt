@@ -1,0 +1,690 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Choose your starting room (floor 1-5, room 1-4), e.g. 1 4, or type load: [2J[H
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [ P ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R2
+Energy: 100   Time: 50   Score: 0
+Inventory: (empty)
+
+Command (help for list): [2J[HYou collected the Emergency Access Card.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [ P ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R2
+Energy: 99   Time: 49   Score: 0
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  
+
+Command (help for list): [2J[HYou collected the Medical Kit.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [ P ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R2
+Energy: 98   Time: 48   Score: 0
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  [%] Medical Kit  
+
+Command (help for list): [2J[HYou move to F4-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [ P ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R1
+Energy: 95   Time: 46   Score: 0
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  [%] Medical Kit  
+
+Command (help for list): [2J[HYou treated the passenger. Passenger rescued!
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [ P ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R1
+Energy: 94   Time: 45   Score: 100
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  
+
+Command (help for list): [2J[HYou move to F5-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [ P ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R1
+Energy: 92   Time: 44   Score: 100
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  
+
+Command (help for list): [2J[HYou search the room...
+  [7] Clue Digit 7
+  -> Clue digit found!
+  [^] Cabinet
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [ P ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R1
+Energy: 91   Time: 43   Score: 110
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  
+
+Command (help for list): [2J[HYou move to F5-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [ P ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R2
+Energy: 89   Time: 42   Score: 110
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  
+
+Command (help for list): [2J[HYou move to F5-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [ P ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R3
+Energy: 87   Time: 41   Score: 110
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  
+
+Command (help for list): [2J[HYou collected the Cat Carrier.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [ P ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R3
+Energy: 86   Time: 40   Score: 110
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F5-R4.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [ P ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R4
+Energy: 83   Time: 38   Score: 110
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou used the Observation Token.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [ P ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R4
+Energy: 83   Time: 53   Score: 110
+Emergency lift trips left: 3
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F4-R4.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [ P ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R4
+Energy: 79   Time: 50   Score: 110
+Emergency lift trips left: 2
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F4-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [ P ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R3
+Energy: 77   Time: 49   Score: 110
+Emergency lift trips left: 2
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou search the room...
+  [2] Clue Digit 2
+  -> Clue digit found!
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [ P ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R3
+Energy: 76   Time: 48   Score: 120
+Emergency lift trips left: 2
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F4-R4.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [ P ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F4-R4
+Energy: 74   Time: 47   Score: 120
+Emergency lift trips left: 2
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F2-R4.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [ P ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R4
+Energy: 70   Time: 44   Score: 120
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F2-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [ P ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R3
+Energy: 68   Time: 43   Score: 120
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou used the Emergency Toolkit.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [ P ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R3
+Energy: 83   Time: 43   Score: 120
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou move to F1-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [ P ]  [   ]  [   ]  
+
+Location: F1-R2
+Energy: 79   Time: 40   Score: 120
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  
+
+Command (help for list): [2J[HYou collected the Master Key.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [ P ]  [   ]  [   ]  
+
+Location: F1-R2
+Energy: 78   Time: 39   Score: 130
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F1-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [ P ]  [   ]  [   ]  [   ]  
+
+Location: F1-R1
+Energy: 75   Time: 37   Score: 130
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F2-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [ P ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R1
+Energy: 73   Time: 36   Score: 130
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F3-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [ P ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R1
+Energy: 71   Time: 35   Score: 130
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F3-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [ P ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R2
+Energy: 69   Time: 34   Score: 130
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou search the room...
+  [4] Clue Digit 4
+  -> Clue digit found!
+  [*] Fuse
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [ P ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R2
+Energy: 68   Time: 33   Score: 140
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F3-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [ P ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R3
+Energy: 65   Time: 31   Score: 140
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [@] Cat Carrier  [<] Master Key  
+
+Command (help for list): [2J[HYou secured the cat. Cat rescued!
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [ P ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R3
+Energy: 64   Time: 30   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F3-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [ P ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R2
+Energy: 61   Time: 28   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F3-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [ P ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F3-R1
+Energy: 59   Time: 27   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F2-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [ P ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R1
+Energy: 57   Time: 26   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F2-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [ P ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R2
+Energy: 55   Time: 25   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F1-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [ P ]  [   ]  
+
+Location: F1-R3
+Energy: 51   Time: 22   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F2-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [ P ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R3
+Energy: 47   Time: 19   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F2-R4.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [ P ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F2-R4
+Energy: 45   Time: 18   Score: 240
+Emergency lift trips left: 1
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F5-R4.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [   ]  [ P ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R4
+Energy: 41   Time: 15   Score: 240
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F5-R3.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [   ]  [ P ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R3
+Energy: 38   Time: 13   Score: 240
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F5-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [ P ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R2
+Energy: 36   Time: 12   Score: 240
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou move to F5-R1.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [ P ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R1
+Energy: 34   Time: 11   Score: 240
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HClick! The cabinet opens. Collect the Train Key with: collect ^
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [ P ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R1
+Energy: 33   Time: 10   Score: 270
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+Command (help for list): [2J[HYou collected the Train Key.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [ P ]  [   ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R1
+Energy: 32   Time: 9   Score: 280
+Inventory: [$] Emergency Access Card  [<] Master Key  [^] Train Key  
+
+Command (help for list): [2J[HYou move to F5-R2.
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [ P ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R2
+Energy: 30   Time: 8   Score: 280
+Inventory: [$] Emergency Access Card  [<] Master Key  [^] Train Key  
+
+Command (help for list): [2J[HYou started the train and boarded it!
+
+===== THE LAST TRAIN =====
+
+      R1     R2     R3     R4
+F5   [   ]  [ P ]  [   ]  [   ]  
+F4   [   ]  [   ]  [   ]  [   ]  
+F3   [   ]  [   ]  [   ]  [   ]  
+F2   [   ]  [   ]  [   ]  [   ]  
+F1   [   ]  [   ]  [   ]  [   ]  
+
+Location: F5-R2
+Energy: 29   Time: 7   Score: 480
+Inventory: [$] Emergency Access Card  [<] Master Key  
+
+*** MISSION COMPLETE! ***
