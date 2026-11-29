@@ -5,21 +5,18 @@
 #include <iostream>
 
 int main() {
-    // Player State Primitives
     int playerFloor = 1;
     int playerRoom = 1;
     int energy = INITIAL_ENERGY;
     int time = INITIAL_TIME;
     int score = INITIAL_SCORE;
-    
+
     char inventory[MAX_INVENTORY_CAPACITY];
     int inventoryCount = 0;
     int emergencyTripsLeft = 0;
 
-    // Objective State Booleans
     bool objectives[NUM_OBJECTIVES] = { false };
 
-    // Building Connectivity & Entity Parallel Matrices
     char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1];
     char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM];
     int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = { 0 };
@@ -41,20 +38,10 @@ int main() {
     std::cout << "===========================================\n";
     std::cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
     std::cout << "===========================================\n";
-    
-    
-        for (int f = NUM_FLOORS - 1; f >= 0; f--) {
-        for (int g = 0; g < ROOMS_PER_FLOOR - 1; g++) std::cout << "[" << horizontalConn[f][g] << "]";
-        std::cout << "  ";
-        for (int r = 0; r < ROOMS_PER_FLOOR; r++) std::cout << entityCounts[f][r] << " ";
-        std::cout << "\n";
-    }
-    std::cout << energy << " " << time << " " << score << "\n";
 
-     /* runSimulation(playerFloor, playerRoom, energy, time, score,
+    runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
                   horizontalConn, roomEntities, entityCounts);
-                  */
 
     return 0;
 }
