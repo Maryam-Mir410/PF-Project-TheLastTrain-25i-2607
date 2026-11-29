@@ -404,8 +404,18 @@ void runSimulation(int& playerFloor, int& playerRoom,
 
     bool started = false;
     while (!started) {
-        std::cout << "Choose your starting room (floor 1-5, room 1-4), e.g. 1 4: ";
+               std::cout << "Choose your starting room (floor 1-5, room 1-4), e.g. 1 4, or type load: ";
         if (!readLine(buf)) return;
+        if (strcmp(buf, "load") == 0) {
+            if (loadGameStateFromFile("out/savegame.txt", playerFloor, playerRoom, energy, time, score,
+                                      inventory, inventoryCount, objectives, emergencyTripsLeft,
+                                      roomEntities, entityCounts)) {
+                started = true;
+            } else {
+                std::cout << "No saved game found.\n";
+            }
+            continue;
+        }
         int f = 0;
         int r = 0;
         if (sscanf(buf, "%d %d", &f, &r) == 2 && validateStartingRoom(f, r, horizontalConn)) {
@@ -473,10 +483,20 @@ void runSimulation(int& playerFloor, int& playerRoom,
                                                 roomEntities, entityCounts[fi][ri]);
                 if (ok) applyCost(energy, time, COST_ITEM_USE_ENERGY, COST_ITEM_USE_TIME);
             }
+               } else if (strcmp(cmd, "save") == 0) {
+            if (saveGameStateToFile("out/savegame.txt", playerFloor, playerRoom, energy, time, score,
+                                    inventory, inventoryCount, objectives, emergencyTripsLeft,
+                                    roomEntities, entityCounts)) std::cout << "Game saved.\n";
+            else std::cout << "Could not save the game.\n";
+        } else if (strcmp(cmd, "load") == 0) {
+            if (loadGameStateFromFile("out/savegame.txt", playerFloor, playerRoom, energy, time, score,
+                                      inventory, inventoryCount, objectives, emergencyTripsLeft,
+                                      roomEntities, entityCounts)) std::cout << "Game loaded.\n";
+            else std::cout << "No saved game found.\n";
         } else if (strcmp(cmd, "help") == 0) {
             std::cout << "Commands:\n";
             std::cout << "  move <floor> <room>   inspect   collect <symbol>\n";
-            std::cout << "  use <symbol>          unlock <code>          quit\n";
+            std::cout << "  use <symbol>          unlock <code> save load quit\n";
         } else if (strcmp(cmd, "quit") == 0) {
             std::cout << "Game ended by player.\n";
             running = false;
@@ -498,7 +518,9 @@ void runSimulation(int& playerFloor, int& playerRoom,
         if (checkEndConditions(energy, time, objectives)) {
             if (objectives[OBJ_MISSION_WON]) std::cout << "\n*** MISSION COMPLETE! ***\n";
             else std::cout << "\n*** MISSION FAILED: you ran out of energy or time. ***\n";
-            running = false;
+                        running = false;
         }
     }
+
+    writeGameSummaryReport("out/game_summary.txt", score, energy, time, objectives, objectives[OBJ_MISSION_WON]);
 }
